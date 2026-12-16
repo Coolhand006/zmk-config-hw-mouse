@@ -9,7 +9,7 @@
 #include <dt-bindings/zmk/reset.h>
 
 &mmv {
-    time-to-max-speed-ms = <150>;
+    time-to-max-speed-ms = <300>;
 };
 
 / {
