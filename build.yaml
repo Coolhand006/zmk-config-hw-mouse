@@ -27,6 +27,8 @@ include:
     shield: corne_hw_left
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_POINTING=y
+    artifact-name: baikal_left_mouse
 
   - board: nice_nano//zmk
     shield: corne_hw_right
+    artifact-name: baikal_right
