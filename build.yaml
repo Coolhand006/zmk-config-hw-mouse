@@ -31,4 +31,5 @@ include:
 
   - board: nice_nano//zmk
     shield: corne_hw_right
+    cmake-args: -DCONFIG_ZMK_POINTING=y
     artifact-name: baikal_right
