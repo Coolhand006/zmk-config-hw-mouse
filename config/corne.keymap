@@ -62,6 +62,9 @@
                              &kp LGUI   &studio_unlock    &kp SPACE    &kp RET    &studio_unlock     &kp RALT
             >;
         };
+        mouse_layer {
+            status = "reserved";
+        };
         extra_1 {
             status = "reserved";
         };
